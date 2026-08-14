@@ -1,32 +1,32 @@
 /**
  * @name AutoQuestComplete
  * @description Automatically completes quests for you ... btw first u have to accept the quest manually...okay...
- * @version 0.9.1
- * @author @aamiaa published by Xenon Colt
+ * @version 1.0.0
+ * @author @aamiaa published by Draco
  * @authorLink https://github.com/aamiaa
- * @website https://github.com/xenoncolt/AutoQuestComplete
- * @source https://raw.githubusercontent.com/xenoncolt/AutoQuestComplete/main/AutoQuestComplete.plugin.js
- * @invite vJRe78YmN8
+ * @website https://github.com/DracoMC-off/AutoQuestComplete
+ * @source https://raw.githubusercontent.com/DracoMC-off/AutoQuestComplete/main/AutoQuestComplete.plugin.js
+ * @invite yS6ku8gttc
  */
 
 const config = {
     main: 'AutoQuestComplete.plugin.js',
     info: {
         name: 'AutoQuestComplete',
-        authorId: "709210314230726776",
-        website: "https://xenoncolt.dev",
-        version: "0.9.1",
+        authorId: "1437086490164199545",
+        website: "https://jtheberg.cloud",
+        version: "1.0.0",
         description: "Automatically completes quests for you",
         author: [
             {
-                name: "@aamiaa",
-                plugin_author: "Xenon Colt",
-                github_username: "xenoncolt",
+                name: "@dracomc___off",
+                plugin_author: "Draco",
+                github_username: "DracoMC-off",
             }
         ],
-        github: "https://github.com/xenoncolt/AutoQuestComplete",
-        invite: "vJRe78YmN8",
-        github_raw: "https://raw.githubusercontent.com/xenoncolt/AutoQuestComplete/main/AutoQuestComplete.plugin.js"
+        github: "https://github.com/DracoMC-off/AutoQuestComplete",
+        invite: "yS6ku8gttc",
+        github_raw: "https://raw.githubusercontent.com/DracoMC-off/AutoQuestComplete/main/AutoQuestComplete.plugin.js"
     },
     changelog: [
         // {
