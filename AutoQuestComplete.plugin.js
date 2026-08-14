@@ -14,7 +14,7 @@ const config = {
     info: {
         name: 'AutoQuestComplete',
         authorId: "1437086490164199545",
-        website: "https://jtheberg.cloud",
+        website: "",
         version: "1.0.0",
         description: "Automatically completes quests for you",
         author: [
